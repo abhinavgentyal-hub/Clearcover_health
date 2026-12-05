@@ -1,0 +1,128 @@
+[
+  {
+    "id": "hdfc_ergo",
+    "name": "HDFC ERGO",
+    "type": "Private General",
+    "csr": 99.1,
+    "csr_scope": "all_lines_irdai",
+    "network_hospitals": 15000,
+    "official_url": "https://www.hdfcergo.com/health-insurance"
+  },
+  {
+    "id": "niva_bupa",
+    "name": "Niva Bupa",
+    "type": "SAHI",
+    "csr": 92.4,
+    "csr_scope": "health_only",
+    "network_hospitals": 10400,
+    "official_url": "https://www.nivabupa.com/health-insurance-plans.html"
+  },
+  {
+    "id": "care_health",
+    "name": "Care Health",
+    "type": "SAHI",
+    "csr": 93.2,
+    "csr_scope": "health_only",
+    "network_hospitals": 11400,
+    "official_url": "https://www.careinsurance.com/health-insurance/"
+  },
+  {
+    "id": "star_health",
+    "name": "Star Health",
+    "type": "SAHI",
+    "csr": 90.1,
+    "csr_scope": "health_only",
+    "network_hospitals": 14000,
+    "official_url": "https://www.starhealth.in/health-insurance/"
+  },
+  {
+    "id": "aditya_birla",
+    "name": "Aditya Birla Health",
+    "type": "SAHI",
+    "csr": 94.5,
+    "csr_scope": "health_only",
+    "network_hospitals": 11000,
+    "official_url": "https://www.adityabirlacapital.com/healthinsurance"
+  },
+  {
+    "id": "icici_lombard",
+    "name": "ICICI Lombard",
+    "type": "Private General",
+    "csr": 98.4,
+    "csr_scope": "all_lines_irdai",
+    "network_hospitals": 10500,
+    "official_url": "https://www.icicilombard.com/health-insurance"
+  },
+  {
+    "id": "tata_aig",
+    "name": "Tata AIG",
+    "type": "Private General",
+    "csr": 98.2,
+    "csr_scope": "all_lines_irdai",
+    "network_hospitals": 11000,
+    "official_url": "https://www.tataaig.com/health-insurance"
+  },
+  {
+    "id": "manipal_cigna",
+    "name": "ManipalCigna",
+    "type": "SAHI",
+    "csr": 91.8,
+    "csr_scope": "health_only",
+    "network_hospitals": 8800,
+    "official_url": "https://www.manipalcigna.com/"
+  },
+  {
+    "id": "bajaj_general",
+    "name": "Bajaj General",
+    "type": "Private General",
+    "csr": 98.0,
+    "csr_scope": "all_lines_irdai",
+    "network_hospitals": 18400,
+    "official_url": "https://www.bajajallianz.com/health-insurance.html"
+  },
+  {
+    "id": "acko",
+    "name": "Acko",
+    "type": "Private General",
+    "csr": 97.4,
+    "csr_scope": "all_lines_irdai",
+    "network_hospitals": 14300,
+    "official_url": "https://www.acko.com/health-insurance/"
+  },
+  {
+    "id": "go_digit",
+    "name": "Go Digit",
+    "type": "Private General",
+    "csr": 96.8,
+    "csr_scope": "all_lines_irdai",
+    "network_hospitals": 16400,
+    "official_url": "https://www.godigit.com/health-insurance"
+  },
+  {
+    "id": "sbi_general",
+    "name": "SBI General",
+    "type": "Private General",
+    "csr": 96.5,
+    "csr_scope": "all_lines_irdai",
+    "network_hospitals": 16000,
+    "official_url": "https://www.sbigeneral.in/health-insurance"
+  },
+  {
+    "id": "new_india",
+    "name": "New India Assurance",
+    "type": "PSU",
+    "csr": 94.8,
+    "csr_scope": "all_lines_irdai",
+    "network_hospitals": 7500,
+    "official_url": "https://www.newindia.co.in/"
+  },
+  {
+    "id": "national_ins",
+    "name": "National Insurance",
+    "type": "PSU",
+    "csr": 93.4,
+    "csr_scope": "all_lines_irdai",
+    "network_hospitals": 6500,
+    "official_url": "https://nationalinsurance.nic.co.in/"
+  }
+]

@@ -1,0 +1,196 @@
+{
+  "cover_tables": {
+    "base": {
+      "metro": 15,
+      "tier_1": 10,
+      "tier_2": 10,
+      "tier_3": 7.5
+    },
+    "family": {
+      "1": 1.0,
+      "2": 1.34,
+      "3_plus": 1.67
+    },
+    "age": [
+      {"from": 46, "multiplier": 1.34},
+      {"from": 60, "multiplier": 1.25}
+    ],
+    "ladder": [5, 7.5, 10, 15, 20, 25, 50, 100]
+  },
+  "row_groups": [
+    {
+      "name": "Plan Basics & Core Coverage",
+      "sub": "Co-pay, waiting periods, restoration & deductibles",
+      "rows": ["Plan Type", "Co-pay", "Waiting Periods", "Restoration Benefits", "Deductibles Coverage"]
+    },
+    {
+      "name": "Room Rent & Hospital Charges",
+      "sub": "Room rent limits, ICU charges, pre/post hospitalisation & daily cash",
+      "rows": ["Room Rent", "ICU Charges", "Pre-Post Hospitalisation Coverage", "Hospital Daily Cash"]
+    },
+    {
+      "name": "Preventive, OPD & Consultations",
+      "sub": "Annual health check-ups, outpatient cover & doctor consultations",
+      "rows": ["Annual Health Check-up", "OPD Cover", "E-consultation / Tele-consultation Cover", "Second Medical Opinion"]
+    },
+    {
+      "name": "Maternity & Family Planning",
+      "sub": "Maternity, critical illness & accident protection",
+      "rows": ["Maternity Benefits", "Critical Illness", "Personal Accident"]
+    },
+    {
+      "name": "Special Treatments & Domiciliary",
+      "sub": "Modern/robotic surgery, AYUSH, ambulance & homecare",
+      "rows": ["Ambulance Cover", "Ayush Coverage", "Robotic Surgery / Modern Treatment", "Homecare / Domiciliary Hospitalisation"]
+    },
+    {
+      "name": "Financials, Network & Settlement",
+      "sub": "Estimated annual premium, cashless hospitals & settlement record",
+      "rows": ["Estimated Annual Premium", "Cashless Hospital Network", "Claim Settlement Ratio"]
+    }
+  ],
+  "personas": {
+    "balanced": {
+      "label": "Balanced All-Round",
+      "desc": "Strong claim protection, low hidden deductions, fair price",
+      "weights": {
+        "hospital_shield": 1.25,
+        "claims_network": 1.15,
+        "waiting_flexibility": 1.05,
+        "value_price": 1.0,
+        "preventive_opd": 0.7,
+        "maternity": 0.45
+      }
+    },
+    "hospital_shield": {
+      "label": "Zero Surprise Bills",
+      "desc": "Prioritises no room-rent caps, zero co-pay, consumables & restoration",
+      "weights": {
+        "hospital_shield": 1.6,
+        "claims_network": 1.2,
+        "waiting_flexibility": 1.1,
+        "value_price": 0.75,
+        "preventive_opd": 0.55,
+        "maternity": 0.35
+      }
+    },
+    "young_family": {
+      "label": "Young Family / Maternity",
+      "desc": "Weights maternity, newborn cover, OPD check-ups & NCB growth",
+      "weights": {
+        "hospital_shield": 1.1,
+        "claims_network": 1.0,
+        "waiting_flexibility": 1.0,
+        "value_price": 0.9,
+        "preventive_opd": 1.1,
+        "maternity": 1.65
+      }
+    },
+    "senior_parents": {
+      "label": "Senior / Parents",
+      "desc": "Prioritises short PED waiting, high CSR, homecare & low co-pay",
+      "weights": {
+        "hospital_shield": 1.35,
+        "claims_network": 1.35,
+        "waiting_flexibility": 1.45,
+        "value_price": 1.0,
+        "preventive_opd": 0.9,
+        "maternity": 0.0
+      }
+    },
+    "value_budget": {
+      "label": "Value & Low Premium",
+      "desc": "Best essential protection per rupee spent",
+      "weights": {
+        "hospital_shield": 1.05,
+        "claims_network": 1.0,
+        "waiting_flexibility": 0.9,
+        "value_price": 1.65,
+        "preventive_opd": 0.5,
+        "maternity": 0.3
+      }
+    }
+  },
+  "factor_buckets": {
+    "Co-pay": "hospital_shield",
+    "Room Rent": "hospital_shield",
+    "ICU Charges": "hospital_shield",
+    "Pre-Post Hospitalisation Coverage": "hospital_shield",
+    "Restoration Benefits": "hospital_shield",
+    "Robotic Surgery / Modern Treatment": "hospital_shield",
+    "Homecare / Domiciliary Hospitalisation": "hospital_shield",
+    "Deductibles Coverage": "hospital_shield",
+    "Waiting Periods": "waiting_flexibility",
+    "Annual Health Check-up": "preventive_opd",
+    "OPD Cover": "preventive_opd",
+    "E-consultation / Tele-consultation Cover": "preventive_opd",
+    "Second Medical Opinion": "preventive_opd",
+    "Hospital Daily Cash": "preventive_opd",
+    "Maternity Benefits": "maternity",
+    "Critical Illness": "hospital_shield",
+    "Personal Accident": "preventive_opd",
+    "Ambulance Cover": "hospital_shield",
+    "Ayush Coverage": "preventive_opd",
+    "Estimated Annual Premium": "value_price",
+    "Cashless Hospital Network": "claims_network",
+    "Claim Settlement Ratio": "claims_network"
+  },
+  "claim_scenarios": [
+    {
+      "id": "cardiac_private",
+      "title": "Major Surgery / Cardiac Stay",
+      "subtitle": "Private single room ₹12,000/day · 5 days · ₹4,50,000 total bill",
+      "total_bill": 450000,
+      "room_rent_per_day": 12000,
+      "days": 5,
+      "room_linked_charges": 280000,
+      "consumables_bill": 38000,
+      "category": "surgical",
+      "is_second_claim_same_year": false,
+      "prior_claims_used_ratio": 0.0
+    },
+    {
+      "id": "cataract_daycare",
+      "title": "Cataract / Daycare Procedure",
+      "subtitle": "Modern lens surgery · ₹1,20,000 bill",
+      "total_bill": 120000,
+      "room_rent_per_day": 0,
+      "days": 1,
+      "room_linked_charges": 0,
+      "consumables_bill": 12000,
+      "category": "cataract",
+      "is_second_claim_same_year": false,
+      "prior_claims_used_ratio": 0.0
+    },
+    {
+      "id": "maternity_delivery",
+      "title": "Maternity & Newborn Delivery",
+      "subtitle": "C-section / normal hospital delivery · ₹1,40,000 bill",
+      "total_bill": 140000,
+      "room_rent_per_day": 8000,
+      "days": 3,
+      "room_linked_charges": 75000,
+      "consumables_bill": 14000,
+      "category": "maternity",
+      "is_second_claim_same_year": false,
+      "prior_claims_used_ratio": 0.0
+    },
+    {
+      "id": "second_claim_icu",
+      "title": "Second Hospitalisation in Same Year (ICU + Robotic)",
+      "subtitle": "Base sum insured already used once · ₹7,50,000 bill · ₹15,000/day room",
+      "total_bill": 750000,
+      "room_rent_per_day": 15000,
+      "days": 6,
+      "room_linked_charges": 420000,
+      "consumables_bill": 65000,
+      "category": "modern_icu",
+      "is_second_claim_same_year": true,
+      "prior_claims_used_ratio": 1.0
+    }
+  ],
+  "csr_source": {
+    "label": "IRDAI Handbook on Indian Insurance Statistics 2024-25 (reference disclosures)",
+    "url": "https://irdai.gov.in/document-detail?documentId=8658868"
+  }
+}
